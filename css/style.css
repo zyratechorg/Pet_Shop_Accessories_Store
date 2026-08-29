@@ -409,6 +409,12 @@ body.dark-theme .theme-rtl-controls .signup-btn {
   color: #FAF8F3;
 }
 
+body.dark-theme .theme-rtl-controls .signup-btn:hover {
+  background-color: var(--secondary);
+  border-color: var(--secondary);
+  color: #FFFFFF;
+}
+
 /* At ≤1024px: completely remove floating controls to prevent any overlap */
 @media (max-width: 1024px) {
   .theme-rtl-controls {
@@ -487,8 +493,8 @@ body.dark-theme .theme-rtl-controls a.dashboard-btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 12px 28px;
-  border-radius: 40px;
+  padding: 14px 32px;
+  border-radius: 16px;
   font-family: var(--font-sans);
   font-size: 14px;
   font-weight: 520;
@@ -710,7 +716,7 @@ body.dark-theme .mobile-nav-controls .mobile-rtl-btn {
   content: '';
   position: absolute;
   inset: 0;
-  background: rgba(0, 0, 0, 0.52);
+  background: rgba(0, 0, 0, 0.30);
   z-index: 1;
 }
 
@@ -750,6 +756,11 @@ body.dark-theme .hero-lifestyle::after {
 
 .hero-lifestyle .hero-description {
   color: rgba(255, 255, 255, 0.85);
+}
+
+body.dark-theme .hero-lifestyle .hero-description,
+body.dark-theme .hero-description {
+  color: #FFFFFF;
 }
 
 .hero-lifestyle .hero-buttons {
@@ -1010,7 +1021,7 @@ body.dark-theme .faq-item {
    CARD HEADING HEIGHT ALIGNMENT
    Equal min-height so sub-content starts at same line
    =================================================== */
-/* Product title — no fixed min-height, natural wrapping */
+/* Product title */
 .product-title {
   font-family: var(--font-serif);
   font-size: 24px;
@@ -1019,6 +1030,7 @@ body.dark-theme .faq-item {
   margin-bottom: 12px;
   color: var(--text-primary);
   text-align: start;
+  min-height: 64px;
 }
 
 /* Benefit/tier/advisory titles still keep alignment */
@@ -3079,36 +3091,42 @@ body.dark-theme .quality-commitment-banner .btn-secondary:hover {
   background-repeat: no-repeat !important;
 }
 
+.story-hero h1,
+.story-hero p {
+  color: #FFFFFF !important;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
 .abt-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/abt3.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/abt3.jpg') !important;
 }
 
 .dog-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/dog-collection.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/dog-collection.jpg') !important;
 }
 
 .cat-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/cat-collection.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/cat-collection.jpg') !important;
 }
 
 .bird-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/bird-collection.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/bird-collection.jpg') !important;
 }
 
 .fish-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/fish-nutrition.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/fish-nutrition.jpg') !important;
 }
 
 .groom-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/appoinment.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/appoinment.jpg') !important;
 }
 
 .brand-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/brand1.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/brand1.jpg') !important;
 }
 
 .contact-bnr {
-  background-image: linear-gradient(rgba(255, 255, 255, 0.8), rgba(255, 255, 255, 0.85)), url('../assets/images/petshop-front.jpg') !important;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url('../assets/images/petshop-front.jpg') !important;
 }
 
 body.dark-theme .abt-bnr {
